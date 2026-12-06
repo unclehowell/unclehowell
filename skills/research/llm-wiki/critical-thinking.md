@@ -13,7 +13,7 @@ Use this note with the LLM Wiki procedure when ingesting or synthesizing evidenc
 
 ## Mental-health material
 
-Do not diagnose people from wiki material or AI chat; infer hidden trauma; lead someone toward a recovered memory; or present an uncorroborated memory as established history. Attribute an individual's account as a report, use neutral wording, and distinguish their experience from independent corroboration. AI has no established human mental health and is not a replacement for qualified care. See `../../docs/critical-thinking-and-ai-mental-health.md` for the evidence review and references.
+Do not diagnose people from wiki material or AI chat; infer hidden trauma; lead someone toward a recovered memory; or present an uncorroborated memory as established history. Attribute an individual's account as a report, use neutral wording, and distinguish their experience from independent corroboration. AI has no established human mental health and is not a replacement for qualified care. See `../../../docs/critical-thinking-and-ai-mental-health.md` for the evidence review and references.
 
 ## Dianetics source note
 
