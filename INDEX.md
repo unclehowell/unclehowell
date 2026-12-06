@@ -29,9 +29,13 @@ Key docs:
 - docs/current-plan.md
 - docs/services.md
 - docs/prince2-quickref.md
+- docs/critical-thinking-and-ai-mental-health.md (evidence discipline and mental-health limits)
+- skills/research/llm-wiki/critical-thinking.md (wiki source handling)
+- skills/mlops/evaluation/lm-evaluation-harness/references/critical-thinking-eval.md (scenario-based checks)
 
 Skills:
 - skills/ (shared skills for all agents)
+- skills/autonomous-ai-agents/codex-harness/SKILL.md (evidence and verification steps)
 
 No secrets:
 - Do not write API keys, passwords, or private URLs into this repo.

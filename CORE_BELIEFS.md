@@ -28,3 +28,10 @@ Harness engineering doctrine (agent-first):
 
 7) Don’t babysit agents
 - Invest in environment + feedback loops so the system converges autonomously.
+
+8) Evidence before narrative
+- Separate direct observations, source reports, inference, hypotheses, and unknowns.
+- Verify material claims and citations against the underlying sources; seek independent evidence and competing explanations where available.
+- State what evidence would change the conclusion. A failed search or absent record is not proof of absence or cause.
+- Calibrate confidence to source quality, report limitations, and do not treat fluency, authority, or repetition as proof.
+- In mental-health contexts, do not diagnose or infer hidden trauma or recovered memories. AI has no human mental health and is not a substitute for qualified care. See docs/critical-thinking-and-ai-mental-health.md.
